@@ -5,9 +5,8 @@
 <p align="center">
   Sou estudante de Sistemas de Informação na Universidade Federal de Ouro Preto e atuo como desenvolvedor fullstack,
   com foco em React no front-end e C#/.NET ou Node.js no back-end. Tenho explorado também IA
-  aplicada, tendo construído um assistente virtual com LangChain e Gemini API para
-  automatizar agendamentos, e contribuo com projetos open source aqui no GitHub. No momento, estou em busca de uma posição como Desenvolvedor Fullstack e 
-  contribuir na construção de projetos robustos e escaláveis.
+  aplicada, tendo construído um assistente virtual com LangChain para
+  automatizar agendamentos, e contribuo com projetos open source aqui no GitHub.
   
 </p>
 
