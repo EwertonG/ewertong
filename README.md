@@ -24,11 +24,7 @@
 ### 🧩 Linguagens e Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,python,cs,dotnet,nodejs,java,postgres,mysql,mongodb,firebase,git,docker,vite,flask&perline=12" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,python,cs,dotnet,nodejs,java,postgres,mongodb,firebase,git,docker&perline=12" />
 </p>
 
 ---
